@@ -10,3 +10,4 @@ faster-whisper
 soundfile
 numpy
 Pillow
+streamlit
